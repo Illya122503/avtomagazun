@@ -1,0 +1,335 @@
+/* ================================
+   ABOUT PAGE STYLES
+   ================================ */
+
+.about-hero {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 40px;
+    align-items: center;
+    margin: 60px 0;
+    padding: 40px;
+    background-color: rgba(255, 193, 7, 0.05);
+    border: 2px solid var(--border-color);
+    border-radius: 8px;
+}
+
+.about-text h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--secondary-gold);
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    color: var(--text-light);
+    margin-bottom: 15px;
+    line-height: 1.8;
+    font-size: 1rem;
+}
+
+/* Stats Section */
+.about-stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.stat-item {
+    background-color: rgba(255, 193, 7, 0.1);
+    padding: 25px;
+    text-align: center;
+    border-radius: 8px;
+    border: 2px solid var(--secondary-gold);
+    transition: var(--transition);
+}
+
+.stat-item:hover {
+    background-color: rgba(255, 193, 7, 0.15);
+    transform: translateY(-5px);
+}
+
+.stat-number {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: var(--secondary-gold);
+    margin-bottom: 10px;
+}
+
+.stat-label {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+/* Mission & Vision Cards */
+.mission-vision {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin: 60px 0;
+}
+
+.mission-card {
+    background: linear-gradient(135deg, rgba(255, 193, 7, 0.08) 0%, rgba(255, 193, 7, 0.05) 100%);
+    border: 2px solid var(--border-color);
+    padding: 30px;
+    border-radius: 8px;
+    text-align: center;
+    transition: var(--transition);
+}
+
+.mission-card:hover {
+    border-color: var(--secondary-gold);
+    background: linear-gradient(135deg, rgba(255, 193, 7, 0.15) 0%, rgba(255, 193, 7, 0.08) 100%);
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px rgba(255, 193, 7, 0.15);
+}
+
+.card-icon {
+    font-size: 3.5rem;
+    margin-bottom: 15px;
+    display: block;
+}
+
+.mission-card h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: var(--secondary-gold);
+    margin-bottom: 15px;
+}
+
+.mission-card p {
+    color: var(--text-muted);
+    line-height: 1.7;
+}
+
+/* Team Section */
+.team-section {
+    margin: 80px 0;
+    padding: 60px 0;
+    border-top: 2px solid var(--secondary-gold);
+    border-bottom: 2px solid var(--secondary-gold);
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.team-card {
+    background-color: rgba(255, 193, 7, 0.08);
+    border: 2px solid var(--border-color);
+    padding: 30px;
+    border-radius: 8px;
+    text-align: center;
+    transition: var(--transition);
+}
+
+.team-card:hover {
+    background-color: rgba(255, 193, 7, 0.12);
+    border-color: var(--secondary-gold);
+    transform: translateY(-8px);
+}
+
+.team-avatar {
+    font-size: 4rem;
+    margin-bottom: 15px;
+    display: block;
+}
+
+.team-card h4 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: var(--text-light);
+    margin-bottom: 5px;
+}
+
+.team-role {
+    color: var(--secondary-gold);
+    font-weight: 600;
+    margin-bottom: 15px;
+    font-size: 0.95rem;
+}
+
+.team-bio {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+/* Why Choose Us */
+.why-choose-us {
+    margin: 80px 0;
+    padding: 60px 0;
+}
+
+.features-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.feature-item {
+    background-color: rgba(255, 193, 7, 0.05);
+    border-left: 4px solid var(--secondary-gold);
+    padding: 30px;
+    border-radius: 6px;
+    transition: var(--transition);
+}
+
+.feature-item:hover {
+    background-color: rgba(255, 193, 7, 0.1);
+    transform: translateX(8px);
+}
+
+.feature-number {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    display: block;
+}
+
+.feature-item h4 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--text-light);
+    margin-bottom: 12px;
+}
+
+.feature-item p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* Testimonials */
+.testimonials {
+    margin: 80px 0;
+    padding: 60px 0;
+    border-top: 2px solid var(--secondary-gold);
+    border-bottom: 2px solid var(--secondary-gold);
+}
+
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.testimonial-card {
+    background-color: rgba(255, 193, 7, 0.08);
+    border: 2px solid var(--border-color);
+    padding: 30px;
+    border-radius: 8px;
+    transition: var(--transition);
+}
+
+.testimonial-card:hover {
+    background-color: rgba(255, 193, 7, 0.12);
+    border-color: var(--secondary-gold);
+    box-shadow: 0 10px 30px rgba(255, 193, 7, 0.15);
+}
+
+.stars {
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+    letter-spacing: 3px;
+}
+
+.testimonial-card p {
+    color: var(--text-light);
+    margin-bottom: 15px;
+    line-height: 1.7;
+    font-style: italic;
+}
+
+.testimonial-author {
+    color: var(--secondary-gold);
+    font-weight: 600;
+    font-style: normal;
+    font-size: 0.95rem;
+}
+
+/* CTA Section */
+.cta-section {
+    background: linear-gradient(135deg, rgba(255, 193, 7, 0.15) 0%, rgba(255, 193, 7, 0.08) 100%);
+    border: 2px solid var(--secondary-gold);
+    padding: 60px 20px;
+    margin-top: 80px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.cta-section h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: var(--secondary-gold);
+    margin-bottom: 15px;
+}
+
+.cta-section p {
+    font-size: 1.1rem;
+    color: var(--text-muted);
+    margin-bottom: 10px;
+}
+
+/* ================================
+   RESPONSIVE
+   ================================ */
+
+@media (max-width: 1024px) {
+    .about-hero {
+        grid-template-columns: 1fr;
+    }
+
+    .about-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .mission-vision {
+        grid-template-columns: 1fr;
+    }
+
+    .team-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .features-list {
+        grid-template-columns: 1fr;
+    }
+
+    .testimonials-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-text h2 {
+        font-size: 1.6rem;
+    }
+
+    .cta-section h2 {
+        font-size: 1.8rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .about-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .stat-number {
+        font-size: 2rem;
+    }
+
+    .about-hero {
+        padding: 20px;
+    }
+}
